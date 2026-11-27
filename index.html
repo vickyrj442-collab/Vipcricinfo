@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071321">
+  <meta name="description" content="VIP Cricinfo - Live cricket scores, matches, news and stats.">
+  <title>VIP Cricinfo | Cricket, Live & Loud</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">VIP</span><span>CRICINFO</span></a>
+    <button class="icon-btn" aria-label="Search" id="searchBtn">⌕</button>
+  </header>
+
+  <nav class="tabs" aria-label="Main navigation">
+    <button class="tab active" data-view="home">Home</button>
+    <button class="tab" data-view="live">Live Scores</button>
+    <button class="tab" data-view="series">Series</button>
+    <button class="tab" data-view="news">News</button>
+    <button class="tab" data-view="stats">Stats</button>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">YOUR WORLD OF CRICKET</p>
+        <h1>Every ball.<br><span>Every moment.</span></h1>
+        <p class="hero-copy">Scores, match stories and cricket records — all in one place.</p>
+      </div>
+      <div class="ball-art" aria-hidden="true">🏏</div>
+    </section>
+
+    <section class="section-head">
+      <div><p class="eyebrow">DON'T MISS A MOMENT</p><h2>Match Centre</h2></div>
+      <span class="live-pill"><i></i> DEMO DATA</span>
+    </section>
+
+    <section class="match-grid" id="matches">
+      <article class="match-card featured">
+        <div class="match-meta"><span>INTERNATIONAL · T20</span><span class="status">UPCOMING</span></div>
+        <div class="teams">
+          <div class="team"><span class="flag">🇮🇳</span><div><b>India</b><small>IND</small></div></div>
+          <div class="vs">VS</div>
+          <div class="team"><span class="flag">🇦🇺</span><div><b>Australia</b><small>AUS</small></div></div>
+        </div>
+        <div class="match-foot"><span>Match schedule to be connected</span><span>›</span></div>
+      </article>
+      <article class="match-card">
+        <div class="match-meta"><span>DOMESTIC · T20</span><span class="status muted">SAMPLE</span></div>
+        <div class="teams compact">
+          <div class="team"><span class="flag">🔵</span><div><b>Blue XI</b><small>BLU</small></div></div>
+          <div class="vs">VS</div>
+          <div class="team"><span class="flag">🟠</span><div><b>Orange XI</b><small>ORG</small></div></div>
+        </div>
+        <div class="match-foot"><span>Illustrative match card</span><span>›</span></div>
+      </article>
+    </section>
+
+    <section class="section-head section-gap">
+      <div><p class="eyebrow">EXPLORE THE GAME</p><h2>Cricket Hub</h2></div>
+    </section>
+    <section class="hub-grid">
+      <button class="hub-card" data-view="live"><span>🏟️</span><b>Live Scores</b><small>Ball-by-ball centre</small></button>
+      <button class="hub-card" data-view="series"><span>🏆</span><b>Series & Fixtures</b><small>Schedules and tables</small></button>
+      <button class="hub-card" data-view="stats"><span>📊</span><b>Player Stats</b><small>Batting and bowling</small></button>
+      <button class="hub-card" data-view="news"><span>📰</span><b>Cricket News</b><small>Latest headlines</small></button>
+    </section>
+
+    <section class="info-panel" id="contentPanel">
+      <p class="eyebrow">BUILD STATUS</p>
+      <h2>VIP Cricinfo is getting ready</h2>
+      <p>This is the first working design prototype. Match cards currently use sample data — live scores, commentary, player databases and news feeds will be connected in the next steps using a cricket data provider.</p>
+    </section>
+  </main>
+
+  <footer><b>VIP CRICINFO</b><span>Independent cricket project · Not affiliated with Cricbuzz or the BCCI</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
